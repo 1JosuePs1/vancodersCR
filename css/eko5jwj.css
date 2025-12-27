@@ -1,0 +1,75 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * josefin-sans:
+ *   - http://typekit.com/eulas/00000000000000007735a0c0
+ * poppins:
+ *   - http://typekit.com/eulas/00000000000000007735fdbf
+ *   - http://typekit.com/eulas/00000000000000007735fdb6
+ *   - http://typekit.com/eulas/00000000000000007735fdb7
+ *   - http://typekit.com/eulas/00000000000000007735fdb2
+ * source-sans-pro:
+ *   - http://typekit.com/eulas/00000000000000003b9b3d63
+ *   - http://typekit.com/eulas/00000000000000003b9b3d61
+ *   - http://typekit.com/eulas/00000000000000003b9b3d5f
+ *
+ * © 2009-2025 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2022-09-29 03:12:59 UTC"}*/
+
+@import url("https://p.typekit.net/p.css?s=1&k=eko5jwj&ht=tk&f=15623.17265.17270.17275.37509.37513.37518.37520&a=123167066&app=typekit&e=css");
+
+@font-face {
+font-family:"josefin-sans";
+src:url("https://use.typekit.net/af/e6897b/00000000000000007735a0c0/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("https://use.typekit.net/af/e6897b/00000000000000007735a0c0/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("https://use.typekit.net/af/e6897b/00000000000000007735a0c0/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"source-sans-pro";
+src:url("https://use.typekit.net/af/61f808/00000000000000003b9b3d63/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/61f808/00000000000000003b9b3d63/27/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/61f808/00000000000000003b9b3d63/27/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"source-sans-pro";
+src:url("https://use.typekit.net/af/b6c887/00000000000000003b9b3d61/27/l?subset_id=2&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/b6c887/00000000000000003b9b3d61/27/d?subset_id=2&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/b6c887/00000000000000003b9b3d61/27/a?subset_id=2&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"source-sans-pro";
+src:url("https://use.typekit.net/af/ca3a3d/00000000000000003b9b3d5f/27/l?subset_id=2&fvd=n2&v=3") format("woff2"),url("https://use.typekit.net/af/ca3a3d/00000000000000003b9b3d5f/27/d?subset_id=2&fvd=n2&v=3") format("woff"),url("https://use.typekit.net/af/ca3a3d/00000000000000003b9b3d5f/27/a?subset_id=2&fvd=n2&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:200;font-stretch:normal;
+}
+
+@font-face {
+font-family:"poppins";
+src:url("https://use.typekit.net/af/1b2b60/00000000000000007735fdbf/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3") format("woff2"),url("https://use.typekit.net/af/1b2b60/00000000000000007735fdbf/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3") format("woff"),url("https://use.typekit.net/af/1b2b60/00000000000000007735fdbf/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i1&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:100;font-stretch:normal;
+}
+
+@font-face {
+font-family:"poppins";
+src:url("https://use.typekit.net/af/070c63/00000000000000007735fdb6/30/l?subset_id=2&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/070c63/00000000000000007735fdb6/30/d?subset_id=2&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/070c63/00000000000000007735fdb6/30/a?subset_id=2&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"poppins";
+src:url("https://use.typekit.net/af/bf384f/00000000000000007735fdb7/30/l?subset_id=2&fvd=n5&v=3") format("woff2"),url("https://use.typekit.net/af/bf384f/00000000000000007735fdb7/30/d?subset_id=2&fvd=n5&v=3") format("woff"),url("https://use.typekit.net/af/bf384f/00000000000000007735fdb7/30/a?subset_id=2&fvd=n5&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"poppins";
+src:url("https://use.typekit.net/af/21f608/00000000000000007735fdb2/30/l?subset_id=2&fvd=n6&v=3") format("woff2"),url("https://use.typekit.net/af/21f608/00000000000000007735fdb2/30/d?subset_id=2&fvd=n6&v=3") format("woff"),url("https://use.typekit.net/af/21f608/00000000000000007735fdb2/30/a?subset_id=2&fvd=n6&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+.tk-josefin-sans { font-family: "josefin-sans",sans-serif; }
+.tk-source-sans-pro { font-family: "source-sans-pro",sans-serif; }
+.tk-poppins { font-family: "poppins",sans-serif; }
